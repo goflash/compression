@@ -1,4 +1,4 @@
-module github.com/goflash/middleware-template
+module github.com/goflash/compression
 
 go 1.23.0
 
@@ -10,6 +10,7 @@ toolchain go1.23.2
 require github.com/goflash/flash/v2 v2.0.0-beta.6
 
 require (
+	github.com/andybalholm/brotli v1.2.0 // indirect
 	github.com/julienschmidt/httprouter v1.3.0 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 )
