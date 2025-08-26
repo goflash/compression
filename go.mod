@@ -7,10 +7,12 @@ toolchain go1.23.2
 // Uncomment when need to use local GoFlash during development
 // replace github.com/goflash/flash/v2 => ../flash
 
-require github.com/goflash/flash/v2 v2.0.0-beta.6
+require (
+	github.com/andybalholm/brotli v1.2.0
+	github.com/goflash/flash/v2 v2.0.0-beta.8
+)
 
 require (
-	github.com/andybalholm/brotli v1.2.0 // indirect
 	github.com/julienschmidt/httprouter v1.3.0 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 )
